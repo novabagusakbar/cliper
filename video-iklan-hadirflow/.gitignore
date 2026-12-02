@@ -3,3 +3,4 @@ out/stills/
 out/hadirflow-iklan-raw.mp4
 out/*.png
 out/cek/
+__pycache__/
