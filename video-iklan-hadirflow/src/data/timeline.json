@@ -1,0 +1,20 @@
+{
+  "catatan": "Waktu dalam detik. Dipakai oleh komponen visual (src/timeline.ts) dan generator musik/SFX (scripts/buat-musik.py).",
+  "adegan": [
+    { "id": 1, "nama": "Masalah", "mulai": 0, "selesai": 10 },
+    { "id": 2, "nama": "HadirFlow", "mulai": 10, "selesai": 20 },
+    { "id": 3, "nama": "Fitur Unggulan", "mulai": 20, "selesai": 40 },
+    { "id": 4, "nama": "Transformasi", "mulai": 40, "selesai": 50 },
+    { "id": 5, "nama": "Branding dan CTA", "mulai": 50, "selesai": 60 }
+  ],
+  "batas": [10, 20, 40, 50],
+  "fitur": [20.6, 22.1, 23.2, 24.3, 25.4, 26.7, 27.8, 28.8, 29.8],
+  "ekosistem": 31.0,
+  "kendali": 34.6,
+  "sfx": {
+    "whoosh": [10, 13.6, 20, 31.0, 34.6, 40, 50],
+    "pop": [1.1, 1.9, 2.6, 3.3, 4.3, 5.2, 6.2, 7.2, 11.2, 15.1, 20.6, 22.1, 23.2, 24.3, 25.4, 26.7, 27.8, 28.8, 29.8, 40.8, 43.2, 45.5, 52.0, 53.4, 54.6],
+    "ping": [0.9, 1.6, 2.2, 2.9, 3.6, 4.6, 5.0, 5.5, 5.9, 6.5, 6.9, 7.4, 7.7, 8.1, 8.4, 8.8],
+    "klik": [36.4]
+  }
+}

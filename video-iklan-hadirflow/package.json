@@ -1,0 +1,27 @@
+{
+  "name": "video-iklan-hadirflow",
+  "private": true,
+  "description": "Video iklan HadirFlow AI Agent 60 detik, 1080x1920, 30 fps (Remotion)",
+  "scripts": {
+    "suara": "python3 scripts/buat-suara.py",
+    "musik": "python3 scripts/buat-musik.py",
+    "aset": "npm run suara && npm run musik",
+    "preview": "remotion studio src/index.ts",
+    "still": "node scripts/still.mjs",
+    "render": "bash scripts/render.sh",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/fonts": "^4.0.548",
+    "@remotion/media": "^4.0.548",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@fontsource/plus-jakarta-sans": "5.2.8",
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}

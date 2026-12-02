@@ -1,0 +1,147 @@
+{
+  "catatan": "Sumber tunggal narasi. 'teks' = subtitle (ejaan baku). 'ucapan' = ejaan untuk mesin suara agar pelafalan benar. 'mulai' = detik mulai di video. 'potongan' = pembagian subtitle per layar.",
+  "baris": [
+    {
+      "id": "s1a",
+      "adegan": 1,
+      "mulai": 0.6,
+      "teks": "Menjalankan bisnis online semakin kompleks.",
+      "ucapan": "Menjalankan bisnis onlain, semakin kompleks.",
+      "potongan": [
+        "Menjalankan bisnis online",
+        "semakin kompleks."
+      ],
+      "tempo": 1.1
+    },
+    {
+      "id": "s1b",
+      "adegan": 1,
+      "mulai": 4.3,
+      "teks": "Banyak chat, banyak pesanan, banyak toko, dan pekerjaan yang tidak ada habisnya.",
+      "ucapan": "Banyak cet, banyak pesanan, banyak toko. Dan pekerjaan yang tidak ada habisnya.",
+      "potongan": [
+        "Banyak chat, banyak pesanan,",
+        "banyak toko,",
+        "dan pekerjaan yang tidak ada habisnya."
+      ],
+      "tempo": 1.0
+    },
+    {
+      "id": "s2a",
+      "adegan": 2,
+      "mulai": 10.3,
+      "teks": "Bayangkan jika semua pekerjaan itu bisa dibantu oleh AI Agent.",
+      "ucapan": "Bayangkan, jika semua pekerjaan itu, bisa dibantu oleh Ei Ai Ejen.",
+      "potongan": [
+        "Bayangkan jika semua pekerjaan itu",
+        "bisa dibantu oleh AI Agent."
+      ],
+      "tempo": 0.85
+    },
+    {
+      "id": "s2b",
+      "adegan": 2,
+      "mulai": 15.1,
+      "teks": "Inilah HadirFlow, partner transformasi digital bisnis Anda.",
+      "ucapan": "Inilah Hadir Flo. Partner transformasi digital bisnis Anda.",
+      "potongan": [
+        "Inilah HadirFlow,",
+        "partner transformasi digital bisnis Anda."
+      ],
+      "tempo": 0.88
+    },
+    {
+      "id": "s3a",
+      "adegan": 3,
+      "mulai": 20.6,
+      "teks": "Dari membalas chat pelanggan, mengelola banyak toko, memantau pesanan,",
+      "ucapan": "Dari membalas cet pelanggan. Mengelola banyak toko. Memantau pesanan.",
+      "potongan": [
+        "Dari membalas chat pelanggan,",
+        "mengelola banyak toko,",
+        "memantau pesanan,"
+      ],
+      "tempo": 1.0
+    },
+    {
+      "id": "s3b",
+      "adegan": 3,
+      "mulai": 26.0,
+      "teks": "menganalisis omzet dan ROAS, hingga membuat konten dan laporan bisnis.",
+      "ucapan": "menganalisis omset dan roas, hingga membuat konten, dan laporan bisnis.",
+      "potongan": [
+        "menganalisis omzet dan ROAS,",
+        "hingga membuat konten",
+        "dan laporan bisnis."
+      ],
+      "tempo": 1.0
+    },
+    {
+      "id": "s3c",
+      "adegan": 3,
+      "mulai": 31.4,
+      "teks": "Semua dalam satu ekosistem AI Agent dengan kendali tetap di tangan Anda.",
+      "ucapan": "Semua, dalam satu ekosistem, Ei Ai Ejen, dengan kendali tetap di tangan Anda.",
+      "potongan": [
+        "Semua dalam satu ekosistem AI Agent",
+        "dengan kendali tetap di tangan Anda."
+      ],
+      "tempo": 1.0
+    },
+    {
+      "id": "s4a",
+      "adegan": 4,
+      "mulai": 40.8,
+      "teks": "Kurangi pekerjaan manual.",
+      "ucapan": "Kurangi pekerjaan manual.",
+      "potongan": [
+        "Kurangi pekerjaan manual."
+      ]
+    },
+    {
+      "id": "s4b",
+      "adegan": 4,
+      "mulai": 43.2,
+      "teks": "Tingkatkan efisiensi.",
+      "ucapan": "Tingkatkan, efisiensi.",
+      "potongan": [
+        "Tingkatkan efisiensi."
+      ],
+      "tempo": 1.1
+    },
+    {
+      "id": "s4c",
+      "adegan": 4,
+      "mulai": 45.5,
+      "teks": "Fokus pada strategi dan pertumbuhan bisnis Anda.",
+      "ucapan": "Fokus pada strategi, dan pertumbuhan bisnis Anda.",
+      "potongan": [
+        "Fokus pada strategi",
+        "dan pertumbuhan bisnis Anda."
+      ]
+    },
+    {
+      "id": "s5a",
+      "adegan": 5,
+      "mulai": 51.0,
+      "teks": "HadirFlow.",
+      "ucapan": "Hadir Flo.",
+      "potongan": [
+        "HadirFlow."
+      ]
+    },
+    {
+      "id": "s5b",
+      "adegan": 5,
+      "mulai": 52.6,
+      "teks": "Bukan sekadar teknologi, tetapi partner untuk membangun bisnis yang lebih siap berkembang.",
+      "ucapan": "Bukan sekadar teknologi, tetapi partner, untuk membangun bisnis yang lebih siap, berkembang.",
+      "potongan": [
+        "Bukan sekadar teknologi,",
+        "tetapi partner untuk membangun bisnis",
+        "yang lebih siap berkembang."
+      ],
+      "tempo": 1.0
+    }
+  ]
+}
