@@ -1,5 +1,5 @@
 {
-  "catatan": "Sumber tunggal narasi. 'teks' = subtitle (ejaan baku). 'ucapan' = ejaan untuk mesin suara agar pelafalan benar. 'mulai' = detik mulai di video. 'potongan' = pembagian subtitle per layar.",
+  "catatan": "Sumber tunggal narasi. 'teks' = subtitle (ejaan baku). 'ucapan' = ejaan untuk mesin suara agar pelafalan benar. 'mulai' = detik mulai di video. 'potongan' = pembagian subtitle per layar. 'tekanan' = awalan kata yang diberi penekanan intonasi.",
   "baris": [
     {
       "id": "s1a",
@@ -11,12 +11,15 @@
         "Menjalankan bisnis online",
         "semakin kompleks."
       ],
-      "tempo": 1.1
+      "tempo": 1.1,
+      "tekanan": [
+        "kompleks"
+      ]
     },
     {
       "id": "s1b",
       "adegan": 1,
-      "mulai": 4.3,
+      "mulai": 4.45,
       "teks": "Banyak chat, banyak pesanan, banyak toko, dan pekerjaan yang tidak ada habisnya.",
       "ucapan": "Banyak cet, banyak pesanan, banyak toko. Dan pekerjaan yang tidak ada habisnya.",
       "potongan": [
@@ -24,7 +27,13 @@
         "banyak toko,",
         "dan pekerjaan yang tidak ada habisnya."
       ],
-      "tempo": 1.0
+      "tempo": 1.0,
+      "tekanan": [
+        "chat",
+        "pesanan",
+        "toko",
+        "habis"
+      ]
     },
     {
       "id": "s2a",
@@ -36,7 +45,13 @@
         "Bayangkan jika semua pekerjaan itu",
         "bisa dibantu oleh AI Agent."
       ],
-      "tempo": 0.85
+      "tempo": 0.85,
+      "tekanan": [
+        "bayangkan",
+        "semua",
+        "ai",
+        "ei"
+      ]
     },
     {
       "id": "s2b",
@@ -48,7 +63,12 @@
         "Inilah HadirFlow,",
         "partner transformasi digital bisnis Anda."
       ],
-      "tempo": 0.88
+      "tempo": 0.88,
+      "tekanan": [
+        "hadir",
+        "partner",
+        "digital"
+      ]
     },
     {
       "id": "s3a",
@@ -61,7 +81,12 @@
         "mengelola banyak toko,",
         "memantau pesanan,"
       ],
-      "tempo": 1.0
+      "tempo": 1.0,
+      "tekanan": [
+        "chat",
+        "toko",
+        "pesanan"
+      ]
     },
     {
       "id": "s3b",
@@ -74,7 +99,13 @@
         "hingga membuat konten",
         "dan laporan bisnis."
       ],
-      "tempo": 1.0
+      "tempo": 1.0,
+      "tekanan": [
+        "om",
+        "ro",
+        "konten",
+        "laporan"
+      ]
     },
     {
       "id": "s3c",
@@ -86,7 +117,12 @@
         "Semua dalam satu ekosistem AI Agent",
         "dengan kendali tetap di tangan Anda."
       ],
-      "tempo": 1.0
+      "tempo": 1.0,
+      "tekanan": [
+        "semua",
+        "satu",
+        "kendali"
+      ]
     },
     {
       "id": "s4a",
@@ -96,6 +132,10 @@
       "ucapan": "Kurangi pekerjaan manual.",
       "potongan": [
         "Kurangi pekerjaan manual."
+      ],
+      "tekanan": [
+        "kurangi",
+        "manual"
       ]
     },
     {
@@ -107,7 +147,10 @@
       "potongan": [
         "Tingkatkan efisiensi."
       ],
-      "tempo": 1.1
+      "tempo": 1.1,
+      "tekanan": [
+        "efisiensi"
+      ]
     },
     {
       "id": "s4c",
@@ -118,6 +161,10 @@
       "potongan": [
         "Fokus pada strategi",
         "dan pertumbuhan bisnis Anda."
+      ],
+      "tekanan": [
+        "strategi",
+        "pertumbuhan"
       ]
     },
     {
@@ -128,6 +175,9 @@
       "ucapan": "Hadir Flo.",
       "potongan": [
         "HadirFlow."
+      ],
+      "tekanan": [
+        "hadir"
       ]
     },
     {
@@ -141,7 +191,12 @@
         "tetapi partner untuk membangun bisnis",
         "yang lebih siap berkembang."
       ],
-      "tempo": 1.0
+      "tempo": 1.0,
+      "tekanan": [
+        "bukan",
+        "partner",
+        "berkembang"
+      ]
     }
   ]
 }
